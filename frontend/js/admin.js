@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", initializeAdminPanel);
 
-// Authentication check function get the token details.
+// Authentication check function get the token detail
 function checkAuth() {
     const token = localStorage.getItem("token");
     if (!token) {
